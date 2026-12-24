@@ -1,0 +1,11 @@
+name: TajikAirdrop
+version: 1.0
+main: tj.server.airdrop.TajikAirdrop
+api-version: 1.16
+commands:
+  airdrop:
+    description: Маълумот дар бораи аирдропи навбатӣ
+    aliases: [ad, drop]
+  airdropforce:
+    description: Фавран партофтани аирдроп (барои админ)
+    permission: tajikairdrop.admin
